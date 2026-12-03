@@ -1,4 +1,4 @@
-# 天道問答（DRS 428685358） / Tian dao wen da: Transcription Dataset
+# 天道問答(哈佛燕京圖書館 DRS 428685358,1889 年刊本)轉錄 / Tian dao wen da: Transcription
 
 底本為哈佛燕京圖書館藏本 DRS 428685358，索書號 RAREB TA 1980.2 2470.2。題葉記光緒十五年己丑（1889）及「山東濟南府藏板」，館目著錄濟南救世會。 [館目](https://id.lib.harvard.edu/alma/990094312740203941/catalog) · [固定掃描](https://commons.wikimedia.org/w/index.php?title=File%3AHarvard_drs_428685358_%E5%A4%A9%E9%81%93%E5%95%8F%E7%AD%94.pdf&oldid=1293876334) · [館藏 IIIF](https://iiif.lib.harvard.edu/manifests/view/drs:428685358)
 
@@ -30,3 +30,13 @@ The two independent readings used the same fixed source images. Claude produced 
 曲宸宇（Chu, Chen-Yu）。2026。天道問答（DRS 428685358） / Tian dao wen da: Transcription Dataset。v0.2.0。資料集。 [固定發行](https://github.com/poplolioi11/tian-dao-wen-da/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24531798) · [系列 DOI](https://doi.org/10.5281/zenodo.24531797)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 22 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/tian-dao-wen-da/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->

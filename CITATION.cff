@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "天道問答（DRS 428685358） / Tian dao wen da: Transcription Dataset",
+  "title": "天道問答(哈佛燕京圖書館 DRS 428685358,1889 年刊本)轉錄 / Tian dao wen da: Transcription",
   "message": "If you use this dataset, cite this version and the source copy.",
   "version": "0.2.0",
   "date-released": "2026-11-24",
@@ -17,6 +17,12 @@
   "repository-code": "https://github.com/poplolioi11/tian-dao-wen-da",
   "abstract": "Tian dao wen da is a one-volume late Qing Christian catechism in vernacular Mandarin attributed to Xiu Huayang. The source copy is dated 1889 (Guangxu 15), and the title leaf identifies Jinan Prefecture, Shandong, as the place where the printing blocks were held. The catechism opens by asking where human beings come from and uses a sequence of questions beginning “Today I…” to guide daily self-examination. It also discusses prayer, the meaning of the Ten Commandments, forgiveness, blessings and salvation. Its question-and-answer format offers material for studying local publishing, Christian missions and Chinese religious vocabulary in late Qing Jinan. This dataset uses 22 fixed images from Harvard-Yenching Library DRS 428685358. The main text is transcribed from 14 pages. The AI-reviewed JSON, TXT and TEI transcription records 31 unresolved comparison items from the primary review. Supplemental image review resolved 3 of those items, leaving 28 open. Full human collation is outstanding.",
   "keywords": [
+    "宗教史",
+    "History of Religion",
+    "漢語基督教文獻",
+    "Chinese Christian Literature",
+    "基督教教理問答",
+    "Christian Catechisms",
     "官話教理問答",
     "Mandarin catechisms",
     "晚清基督教",
@@ -32,7 +38,18 @@
     "十誡",
     "Ten Commandments",
     "免罪與救恩",
-    "Forgiveness and salvation"
+    "Forgiveness and salvation",
+    "Chinese Christian tracts",
+    "華文基督教小冊",
+    "Missionary printing",
+    "傳教出版",
+    "Catechisms",
+    "教理問答",
+    "Mandarin Chinese",
+    "官話",
+    "基督教倫理",
+    "Christian ethics",
+    "傳教印刷"
   ],
   "doi": "10.5281/zenodo.24531798",
   "identifiers": [
